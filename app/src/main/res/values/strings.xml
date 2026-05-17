@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ScholarSYNC_Final</string>
+    <string name="forgot_password"><u>Forgot password?</u></string>
+    <string name="dont_have_account">Don\'t You have an account? Sign up</string>
+    <string name="show_password">Show Password</string>
+    <string name="scholar_sync">ScholarSync</string>
+    <string name="tagline">Your Learning Partner</string>
+    <string name="logo_desc">ScholarSync Logo</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="register">Register</string>
+    <string name="login_title">Login to ScholarSync</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="all_tasks">All Tasks</string>
+    <string name="add_new_tasks">Add New Tasks</string>
+    <string name="calendar">Calendar</string>
+    <string name="dev_info">Developer Info</string>
+    <string name="notification">Notification</string>
+    <string name="logout">Logout</string>
+    <string name="cancel">Cancel</string>
+    <string name="are_you_sure">Are you sure ?</string>
+</resources>

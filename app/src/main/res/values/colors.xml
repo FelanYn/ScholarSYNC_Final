@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#06023F</color>
+    <color name="card_bg">#6E56A5</color>
+    <color name="card_light">#E0D6F5</color>
+    <color name="gold_heading">#F1D683</color>
+    <color name="button_bg">#2C2C2C</color>
+    <color name="logout_red">#D32F2F</color>
+    <color name="circle_large">#4D3A84</color>
+    <color name="circle_small">#5D489A</color>
+    <color name="text_hint">#A0A0A0</color>
+    <color name="text_primary">#2C1E4A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="calendar_today">#4CAF50</color>
+    <color name="calendar_task">#F1D683</color>
+</resources>

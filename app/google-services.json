@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "279171455878",
+    "project_id": "scholarsync-43f71",
+    "storage_bucket": "scholarsync-43f71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279171455878:android:f744eca99bd37bb2b76a07",
+        "android_client_info": {
+          "package_name": "com.example.geminitest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279171455878-57ddo76mit0eblm5vd0mrv5b2kafbqp0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc4HSEAdSArcIPWA1KXBg9qs0iksOABdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279171455878-57ddo76mit0eblm5vd0mrv5b2kafbqp0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
